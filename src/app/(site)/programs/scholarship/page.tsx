@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { PageHeader } from "@/components/layout/PageHeader";
-import { PendingNotice } from "@/components/PendingNotice";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { FeatureProgram, Highlights, PillarFooter, PillarNav, WhatWeDo } from "@/components/programs/PillarSections";
@@ -86,11 +85,13 @@ export default function ScholarshipPage() {
           SOC Alliance&rsquo;s annual scholarship competition for Chicagoland high school students,
           judged on vocal or instrumental performance.
         </p>
-        <div className="mt-2">
-          <PendingNotice>
-            <p>Eligibility, deadline, and application details for the next Talent Hunt Competition are pending.</p>
-          </PendingNotice>
-        </div>
+        <p>
+          For eligibility and application details for the next competition,{" "}
+          <Link href="/contact" className="font-semibold text-primary hover:underline">
+            contact us
+          </Link>
+          .
+        </p>
       </FeatureProgram>
 
       <section id="recipients-2026" className="scroll-mt-32 py-14 md:py-20">

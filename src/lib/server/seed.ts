@@ -64,6 +64,7 @@ export async function seedDatabase(exec: Exec): Promise<void> {
   await seedSocialLinks(exec);
   await seedNewsletters(exec);
   await seedFall2026Content(exec, claimed.length > 0);
+  await clearLaunchPlaceholders(exec);
   await bootstrapOwner(exec);
 }
 
@@ -120,6 +121,20 @@ async function seedNewsletters(exec: Exec): Promise<void> {
 // seeded before it arrived (a fresh database already gets it from the
 // defaults). Edits already made in the admin are left alone: the 2026 gala
 // is only updated if it still has its original location.
+// At launch the homepage impact footnote's old default ("…as we confirm the
+// numbers") was retired. Blank it in the database too, but only if it is still
+// that exact wording, so a footnote an admin wrote stays.
+async function clearLaunchPlaceholders(exec: Exec): Promise<void> {
+  const claimed = await exec(
+    `INSERT INTO meta (key, value) VALUES ('cleared_launch_placeholders_v1', $1) ON CONFLICT (key) DO NOTHING RETURNING key`,
+    [new Date().toISOString()]
+  );
+  if (claimed.length === 0) return;
+  await exec(`UPDATE settings SET value = '', updated_at = now() WHERE key = 'impact_note' AND value = $1`, [
+    "More of our impact story, like students mentored and families supported, is on its way as we confirm the numbers.",
+  ]);
+}
+
 async function seedFall2026Content(exec: Exec, freshDatabase: boolean): Promise<void> {
   const claimed = await exec(
     `INSERT INTO meta (key, value) VALUES ('seeded_fall_2026_v1', $1) ON CONFLICT (key) DO NOTHING RETURNING key`,

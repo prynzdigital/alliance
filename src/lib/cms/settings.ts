@@ -56,9 +56,8 @@ export const SETTING_GROUPS: SettingGroup[] = [
         key: "impact_note",
         label: "Impact footnote",
         type: "textarea",
-        default:
-          "More of our impact story, like students mentored and families supported, is on its way as we confirm the numbers.",
-        help: "Leave blank to hide.",
+        default: "",
+        help: "Optional line under the figure. Leave blank to hide.",
       },
       {
         key: "about_blurb",

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { PageHeader } from "@/components/layout/PageHeader";
-import { PendingNotice } from "@/components/PendingNotice";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { StatBand } from "@/components/StatBand";
@@ -153,12 +152,14 @@ export default function FinancialsPage() {
       <Container className="py-14 md:py-20">
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2">
           <Reveal>
-            <SectionHeading eyebrow="Documents" title="Form 990 & Annual Report" />
-            <div className="mt-6 max-w-xl">
-              <PendingNotice>
-                <p>Publishing the filed Form 990 or an annual report here requires SOC Alliance&rsquo;s permission.</p>
-              </PendingNotice>
-            </div>
+            <SectionHeading eyebrow="Documents" title="Form 990" />
+            <p className="mt-6 max-w-xl text-sm leading-relaxed text-text-muted">
+              To request a copy of our most recent IRS Form 990, please{" "}
+              <Link href="/contact" className="font-semibold text-primary hover:underline">
+                contact us
+              </Link>
+              .
+            </p>
           </Reveal>
           <Reveal delay={75} className="rounded-3xl bg-surface p-6 ring-1 ring-black/5 sm:p-8">
             <h3 className="text-xl">Support the Work</h3>

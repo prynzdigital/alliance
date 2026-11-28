@@ -112,14 +112,6 @@ export default async function OurStoryPage() {
         <Reveal delay={75}>
           <SectionHeading eyebrow="Who We Are" title="A 501(c)(3) Rooted in Chicago’s South Side" />
           <p className="mt-4 whitespace-pre-line text-sm text-text-muted">{settings.who_we_are}</p>
-          <p className="mt-4 text-sm text-text-muted">
-            SOC Alliance&rsquo;s founding history is currently being confirmed with the
-            organization. The current site states the organization was established in 1995,
-            which does not align with its 2015 IRS tax-exempt ruling year, and public
-            nonprofit registries suggest a possible — unconfirmed — connection to a
-            predecessor entity. Neither claim will be published here until SOC Alliance
-            confirms the accurate history.
-          </p>
         </Reveal>
       </div>
       </Container>
@@ -253,14 +245,6 @@ export default async function OurStoryPage() {
             ))}
           </Reveal>
         )}
-
-        <p className="mt-10 max-w-3xl text-sm text-text-muted">
-          Note on accuracy: SOC Alliance&rsquo;s most recent IRS Form 990 lists Gerald McCarthy
-          as Treasurer (rather than Director) and includes an additional director, John Moore,
-          who does not appear on the roster above. This page reflects the current live site;
-          we&rsquo;ve flagged the discrepancy with SOC Alliance and will update it once
-          confirmed.
-        </p>
       </div>
 
       <Reveal className="mt-16 flex max-w-3xl flex-wrap items-center justify-between gap-4 border-t border-black/10 pt-8">

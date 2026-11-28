@@ -4,7 +4,6 @@ import Link from "next/link";
 import { CtaBand } from "@/components/CtaBand";
 import { Container } from "@/components/layout/Container";
 import { PageHeader } from "@/components/layout/PageHeader";
-import { PendingNotice } from "@/components/PendingNotice";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { VolunteerForm } from "@/components/VolunteerForm";
@@ -165,11 +164,10 @@ export default async function GetInvolvedPage() {
                   );
                 })}
               </ul>
-              <div className="mt-6 max-w-xl">
-                <PendingNotice>
-                  <p>A list of specific, current volunteer opportunities and time commitments is pending.</p>
-                </PendingNotice>
-              </div>
+              <p className="mt-6 max-w-xl text-sm leading-relaxed text-text-muted">
+                Tell us what interests you and when you&rsquo;re available, and we&rsquo;ll be in touch
+                about current opportunities.
+              </p>
             </Reveal>
 
             <Reveal delay={75}>
@@ -214,11 +212,9 @@ export default async function GetInvolvedPage() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-6">
-                <PendingNotice>
-                  <p>Specific current openings, qualifications, and compensation ranges are pending.</p>
-                </PendingNotice>
-              </div>
+              <p className="mt-6 max-w-xl text-sm leading-relaxed text-text-muted">
+                Ask us about current openings and how to apply.
+              </p>
               <div className="mt-6">
                 <Button href={applyHref} pill>
                   Inquire About a Role
@@ -246,11 +242,10 @@ export default async function GetInvolvedPage() {
                 &mdash; not only around our flagship Mardi Gras Scholarship Fundraiser, where sponsorships
                 start at $500.
               </p>
-              <div className="mt-6 max-w-xl">
-                <PendingNotice>
-                  <p>Year-round sponsorship tiers and in-kind partnership options are still being finalized.</p>
-                </PendingNotice>
-              </div>
+              <p className="mt-4 max-w-xl text-sm leading-relaxed text-text-muted">
+                Get in touch to talk through sponsorship and partnership options that fit your
+                organization.
+              </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Button href="/contact" pill>
                   Contact Us About Partnering

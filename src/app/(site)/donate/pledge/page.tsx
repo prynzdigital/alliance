@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Container } from "@/components/layout/Container";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { CtaBand } from "@/components/CtaBand";
-import { PendingNotice } from "@/components/PendingNotice";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 
@@ -93,11 +92,9 @@ export default function PledgePage() {
               <p className="mt-2 text-sm text-text-muted">
                 A five-year commitment supporting a capital project.
               </p>
-              <div className="mt-4">
-                <PendingNotice>
-                  <p>The scope, cost, and timeline of the underlying capital project are pending.</p>
-                </PendingNotice>
-              </div>
+              <p className="mt-2 text-sm text-text-muted">
+                Contact us to learn more about the project your pledge supports.
+              </p>
               <p className="mt-auto pt-6 text-xs font-bold uppercase tracking-widest text-secondary-dark">
                 5-year term &middot; Capital project
               </p>
@@ -129,16 +126,10 @@ export default function PledgePage() {
             ))}
           </ol>
           <Reveal delay={200}>
-            <div className="mt-8 max-w-3xl">
-              <PendingNotice>
-                <p>
-                  Pledge agreements are a legal commitment, so they&rsquo;ll be signed through a
-                  dedicated e-signature platform rather than a web form once SOC Alliance selects
-                  one. In the meantime, reach out and we&rsquo;ll walk you through starting a
-                  pledge directly.
-                </p>
-              </PendingNotice>
-            </div>
+            <p className="mt-8 max-w-3xl text-sm text-text-muted">
+              Pledge agreements are a legal commitment, so we start every pledge with a
+              conversation. Reach out and we&rsquo;ll walk you through it.
+            </p>
           </Reveal>
         </Container>
       </section>
