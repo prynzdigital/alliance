@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Archivo, Inter } from "next/font/google";
 import "./globals.css";
 
@@ -25,6 +25,18 @@ export const metadata: Metadata = {
   },
   description:
     "SOC Alliance is a Chicago South Side nonprofit uplifting the Woodlawn/Fuller Park community through scholarship, economic development, community, and health programs.",
+  applicationName: "SOC Alliance",
+  // Home-screen app on iPhone/iPad (the icon is src/app/apple-icon.png).
+  appleWebApp: {
+    capable: true,
+    title: "SOC Alliance",
+    statusBarStyle: "default",
+  },
+};
+
+// Colors the browser bar and the installed app's title bar.
+export const viewport: Viewport = {
+  themeColor: "#081c2e",
 };
 
 // Shared shell only — the public site's header/footer live in (site)/layout.tsx

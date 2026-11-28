@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#081c2e" />
+    <title>You're offline | SOC Alliance</title>
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 16px;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        color: #ffffff;
+        background:
+          radial-gradient(60% 50% at 10% 10%, rgba(86, 87, 193, 0.45), transparent),
+          radial-gradient(50% 45% at 90% 90%, rgba(209, 165, 66, 0.22), transparent),
+          #081c2e;
+        text-align: center;
+      }
+      main { max-width: 420px; }
+      img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35); }
+      h1 { margin: 24px 0 8px; font-size: 28px; line-height: 1.2; }
+      p { margin: 0; font-size: 16px; line-height: 1.5; color: rgba(255, 255, 255, 0.8); }
+      a {
+        display: inline-block;
+        margin-top: 28px;
+        padding: 12px 24px;
+        border-radius: 999px;
+        background: #d1a542;
+        color: #081c2e;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      a:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+      .contact { margin-top: 32px; font-size: 14px; color: rgba(255, 255, 255, 0.65); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/icons/icon-192.png" alt="SOC Alliance logo" />
+      <h1>You're offline</h1>
+      <p>Check your internet connection, then try again.</p>
+      <a href="" onclick="location.reload(); return false;">Try again</a>
+      <p class="contact">Strengthening Our Community Alliance</p>
+    </main>
+  </body>
+</html>
