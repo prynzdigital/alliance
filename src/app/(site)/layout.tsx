@@ -1,6 +1,7 @@
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { TopBar } from "@/components/layout/TopBar";
+import { InstallPrompt } from "@/components/InstallPrompt";
 import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 import { getEvents, getNewsletters, getSettings, getSocialLinks } from "@/lib/cms/content";
 import { getUpcomingEvents } from "@/lib/events";
@@ -60,6 +61,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       </main>
       <SiteFooter settings={settings} socialLinks={socialLinks} latestNewsletter={newsletters[0]} />
       <ServiceWorkerRegister />
+      <InstallPrompt />
     </>
   );
 }
