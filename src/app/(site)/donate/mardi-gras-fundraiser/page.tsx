@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     "The Omega Mardi Gras Scholarship Fundraiser — SOC Alliance's flagship annual gala, co-hosted with the Sigma Omega Chapter of Omega Psi Phi Fraternity, Inc.",
 };
 
+// Requested by the client: donations from this page go to the main domain.
+const DONATE_URL = "https://www.socalliance.org/donate";
+
 export default async function MardiGrasPage() {
   // Editions come from the shared Events & News list (any event whose title
   // mentions Omega Mardi Gras), newest first, so a new edition only needs
@@ -74,7 +77,7 @@ export default async function MardiGrasPage() {
                 <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
                   <ArrowPillLink label="Become a Sponsor" href="/get-involved#partner-with-us" />
                   <Link
-                    href="/donate"
+                    href={DONATE_URL}
                     className="text-sm font-bold text-white underline-offset-4 transition-colors hover:text-secondary hover:underline"
                   >
                     Or make a donation
@@ -288,7 +291,7 @@ export default async function MardiGrasPage() {
         title="Become a Sponsor"
         image="/omega-gras.jpg"
         primary={{ label: "Sponsor the Gala", href: "/get-involved#partner-with-us" }}
-        secondary={{ label: "Or make a donation", href: "/donate" }}
+        secondary={{ label: "Or make a donation", href: DONATE_URL }}
       >
         <p>
           Sponsorships start at $500 and put your name behind scholarships for students in our
