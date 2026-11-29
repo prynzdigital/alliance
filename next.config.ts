@@ -24,7 +24,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/donate/give",
-        destination: "/donate",
+        destination: "/donate#give",
         permanent: true,
       },
       {

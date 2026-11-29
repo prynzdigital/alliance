@@ -116,7 +116,7 @@ export default async function DonatePage() {
           </Reveal>
 
           <Reveal delay={75}>
-            <div className="rounded-card bg-background p-2 shadow-xl ring-1 ring-black/5">
+            <div id="give" className="scroll-mt-40 rounded-card bg-background p-2 shadow-xl ring-1 ring-black/5">
               <DonorboxEmbed src={settings.donorbox_embed_url} />
             </div>
           </Reveal>
