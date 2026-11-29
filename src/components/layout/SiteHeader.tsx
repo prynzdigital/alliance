@@ -147,7 +147,7 @@ export function SiteHeader({ phone }: { phone: string }) {
                 transparent ? "text-white/75" : "text-text-muted"
               }`}
             >
-              Support Our Community
+              Strengthening Our Community
             </span>
           </span>
         </Link>
