@@ -209,6 +209,9 @@ export async function saveSettingsGroup(groupSlug: string, _prev: ActionState, f
     if (field.key === "donorbox_embed_url" && value && !/^https:\/\/donorbox\.org\/embed\//.test(value)) {
       fieldErrors[field.key] = "Must be a https://donorbox.org/embed/… link.";
     }
+    if (field.key === "mardi_gras_donorbox_campaign" && value && !/^[a-z0-9-]+$/.test(value)) {
+      fieldErrors[field.key] = "Use the campaign name only: lowercase letters, numbers and dashes.";
+    }
     updates.push([field.key, value]);
   }
   if (Object.keys(fieldErrors).length > 0) {

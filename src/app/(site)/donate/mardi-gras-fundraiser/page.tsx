@@ -75,7 +75,7 @@ export default async function MardiGrasPage() {
                   </p>
                 )}
                 <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-                  <ArrowPillLink label="Become a Sponsor" href="/get-involved#partner-with-us" />
+                  <ArrowPillLink label="Become a Sponsor" href="/donate/mardi-gras-fundraiser/give" />
                   <Link
                     href={DONATE_URL}
                     className="text-sm font-bold text-white underline-offset-4 transition-colors hover:text-secondary hover:underline"
@@ -208,7 +208,7 @@ export default async function MardiGrasPage() {
                 Chicagoland.
               </p>
               <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-                <ArrowPillLink label="Become a Sponsor" href="/get-involved#partner-with-us" />
+                <ArrowPillLink label="Become a Sponsor" href="/donate/mardi-gras-fundraiser/give" />
               </div>
             </Reveal>
             <Reveal delay={75}>
@@ -290,7 +290,7 @@ export default async function MardiGrasPage() {
         eyebrow="Support the Gala"
         title="Become a Sponsor"
         image="/omega-gras.jpg"
-        primary={{ label: "Sponsor the Gala", href: "/get-involved#partner-with-us" }}
+        primary={{ label: "Sponsor the Gala", href: "/donate/mardi-gras-fundraiser/give" }}
         secondary={{ label: "Or make a donation", href: DONATE_URL }}
       >
         <p>

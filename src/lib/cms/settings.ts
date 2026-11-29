@@ -106,7 +106,7 @@ export const SETTING_GROUPS: SettingGroup[] = [
   {
     slug: "donations",
     title: "Donations",
-    description: "The embedded Donorbox form on the Donate page.",
+    description: "The Donorbox forms on the Donate page and the Mardi Gras giving page.",
     fields: [
       {
         key: "donorbox_embed_url",
@@ -114,6 +114,13 @@ export const SETTING_GROUPS: SettingGroup[] = [
         type: "url",
         default: "https://donorbox.org/embed/general-donation-36?default_interval=o",
         help: "Must be a donorbox.org/embed/… link.",
+      },
+      {
+        key: "mardi_gras_donorbox_campaign",
+        label: "Mardi Gras Donorbox campaign",
+        type: "text",
+        default: "mardi-gras-2027-sponsorships",
+        help: "The campaign name from the Donorbox widget code (campaign=\"…\"), used on Donate → Mardi Gras → Give. Lowercase letters, numbers and dashes only.",
       },
     ],
   },
