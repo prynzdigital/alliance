@@ -104,6 +104,20 @@ export const SETTING_GROUPS: SettingGroup[] = [
     ],
   },
   {
+    slug: "get-involved",
+    title: "Get Involved",
+    description: "Buttons on the Get Involved page.",
+    fields: [
+      {
+        key: "careers_apply_url",
+        label: "\"Inquire About a Role\" link",
+        type: "url",
+        default: "https://forms.gle/sRpvbxwnVGaxozbf7",
+        help: "Where the Careers button goes (for example a Google Form). Opens in a new tab. Leave blank to have the button start an email to the contact address instead.",
+      },
+    ],
+  },
+  {
     slug: "donations",
     title: "Donations",
     description: "The Donorbox forms on the Donate page and the Mardi Gras giving page.",

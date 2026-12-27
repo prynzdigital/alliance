@@ -84,7 +84,7 @@ export const getEvents = cmsQuery(
   defaultEvents
 );
 
-export const getSettings = cmsQuery(
+const getStoredSettings = cmsQuery(
   "settings",
   async (): Promise<SiteSettings> => {
     const rows = await sql<{ key: string; value: string }>`SELECT key, value FROM settings`;
@@ -93,6 +93,12 @@ export const getSettings = cmsQuery(
     return merged;
   },
   DEFAULT_SETTINGS
+);
+
+// Defaults are applied again outside the data cache so a setting added in a
+// new release shows its default even if an older cached copy lacks the key.
+export const getSettings = cache(
+  async (): Promise<SiteSettings> => ({ ...DEFAULT_SETTINGS, ...(await getStoredSettings()) })
 );
 
 export const getBoard = cmsQuery(

@@ -66,7 +66,8 @@ const ways = [
 
 export default async function GetInvolvedPage() {
   const [settings, svpiRoles] = await Promise.all([getSettings(), getCareerRoles()]);
-  const applyHref = buildMailtoHref(
+  const applyUrl = settings.careers_apply_url?.trim();
+  const applyHref = applyUrl || buildMailtoHref(
     settings.contact_email,
     "SVPI role inquiry",
     "I'm interested in learning more about open roles with the Strengthening Violence Prevention Initiative.\n\nName:\nRole of interest:\n"
@@ -216,8 +217,13 @@ export default async function GetInvolvedPage() {
                 Ask us about current openings and how to apply.
               </p>
               <div className="mt-6">
-                <Button href={applyHref} pill>
+                <Button
+                  href={applyHref}
+                  pill
+                  {...(applyUrl ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                >
                   Inquire About a Role
+                  {applyUrl && <span className="sr-only"> (opens in a new tab)</span>}
                 </Button>
               </div>
             </Reveal>
